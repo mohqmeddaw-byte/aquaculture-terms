@@ -129,3 +129,7 @@ h2.grp .gar{display:block;font-size:12px;font-weight:600;color:var(--muted);marg
 .yn-n{color:var(--red);font-weight:800}
 .why{font-size:12.6px;color:var(--muted);margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
 .op{display:block;font-size:13.4px;color:#33415a;margin-top:3px}
+.fmts{margin:10px 0}
+.fmt{background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 12px;margin:10px 0}
+.fmt .fmth{font-weight:800;color:#12365f;font-size:15px;margin-bottom:5px}
+.fmt p{margin:0;font-size:14.4px}
