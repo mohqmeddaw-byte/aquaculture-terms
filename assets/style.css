@@ -133,3 +133,6 @@ h2.grp .gar{display:block;font-size:12px;font-weight:600;color:var(--muted);marg
 .fmt{background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 12px;margin:10px 0}
 .fmt .fmth{font-weight:800;color:#12365f;font-size:15px;margin-bottom:5px}
 .fmt p{margin:0;font-size:14.4px}
+/* quiz: keep the answer hidden until he asks for it (the pills stay visible) */
+.qbox .ans{display:none}
+.qbox .ans.show{display:block}
